@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MenHouse Barbearia — Cortes precisos, estilo que dura. Agende agora em uma de nossas 3 unidades em São Paulo.">
+  <title>MenHouse — Barbearia Premium</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <div class="announcement-bar__inner">
+      <span>AGENDAMENTO ONLINE DISPONÍVEL — PRIMEIRA VISITA COM 10% OFF</span>
+      <span class="ann-right">SEG–SAB · 09H ÀS 20H</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="header-logo">
+        <a href="#home">MEN<span>HOUSE</span></a>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#services">SERVIÇOS</a></li>
+          <li><a href="#barbers">BARBEIROS</a></li>
+          <li><a href="#locations">UNIDADES</a></li>
+          <li><a href="#contact">CONTATO</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#booking" class="btn-booking">AGENDAR</a>
+        <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#home" class="mobile-link">HOME</a></li>
+        <li><a href="#services" class="mobile-link">SERVIÇOS</a></li>
+        <li><a href="#barbers" class="mobile-link">BARBEIROS</a></li>
+        <li><a href="#locations" class="mobile-link">UNIDADES</a></li>
+        <li><a href="#contact" class="mobile-link">CONTATO</a></li>
+        <li><a href="#booking" class="mobile-link mobile-cta">AGENDAR AGORA →</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1622288432450-277d0fef5ed6?w=1600&q=80"
+          alt="MenHouse Barbearia interior"
+          class="hero-img"
+        >
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-num">4.9</span>
+          <span class="rating-of">de 5 · +5.000 clientes</span>
+        </div>
+        <h1>MENHOUSE<br>BARBEARIA</h1>
+        <p class="hero-sub">Cortes precisos.<br>Estilo que dura.</p>
+        <a href="#booking" class="btn btn-hero">AGENDAR AGORA</a>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">NOSSOS SERVIÇOS</p>
+        </div>
+        <div class="services-track" role="list">
+
+          <div class="service-card" role="listitem">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80" alt="Corte Clássico" class="service-img">
+              <div class="service-badge">MAIS PEDIDO</div>
+            </div>
+            <div class="service-info">
+              <h3 class="service-name">CORTE CLÁSSICO</h3>
+              <p class="service-price">R$ 45,00</p>
+              <p class="service-desc">Corte masculino com acabamento perfeito e estilo atemporal. Inclui lavagem e finalização.</p>
+            </div>
+          </div>
+
+          <div class="service-card" role="listitem">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1562004760-aceed7bb0fe3?w=600&q=80" alt="Barba Completa" class="service-img">
+            </div>
+            <div class="service-info">
+              <h3 class="service-name">BARBA COMPLETA</h3>
+              <p class="service-price">R$ 35,00</p>
+              <p class="service-desc">Aparamento, modelagem e hidratação da barba com produtos premium selecionados.</p>
+            </div>
+          </div>
+
+          <div class="service-card" role="listitem">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600&q=80" alt="Corte + Barba" class="service-img">
+              <div class="service-badge">COMBO</div>
+            </div>
+            <div class="service-info">
+              <h3 class="service-name">CORTE + BARBA</h3>
+              <p class="service-price">R$ 70,00</p>
+              <p class="service-desc">O pacote completo: corte preciso e barba impecável em uma única sessão.</p>
+            </div>
+          </div>
+
+          <div class="service-card" role="listitem">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1626015365107-bde03f3e5a11?w=600&q=80" alt="Navalhação" class="service-img">
+            </div>
+            <div class="service-info">
+              <h3 class="service-name">NAVALHAÇÃO</h3>
+              <p class="service-price">R$ 40,00</p>
+              <p class="service-desc">Limpeza e acabamento com navalha para um visual suave e bem definido.</p>
+            </div>
+          </div>
+
+          <div class="service-card" role="listitem">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80" alt="Hidratação Capilar" class="service-img">
+            </div>
+            <div class="service-info">
+              <h3 class="service-name">HIDRATAÇÃO</h3>
+              <p class="service-price">R$ 50,00</p>
+              <p class="service-desc">Tratamento intensivo para cabelos ressecados. Recupera brilho, maciez e vitalidade.</p>
+            </div>
+          </div>
+
+          <div class="service-card" role="listitem">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80" alt="Design de Sobrancelha" class="service-img">
+            </div>
+            <div class="service-info">
+              <h3 class="service-name">DESIGN DE<br>SOBRANCELHA</h3>
+              <p class="service-price">R$ 20,00</p>
+              <p class="service-desc">Modelagem e alinhamento de sobrancelha para um visual refinado e bem cuidado.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY MENHOUSE (split right) ========== -->
+    <section class="split-section" id="about">
+      <div class="split-inner">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=1000&q=80" alt="Por que MenHouse" class="split-img">
+        </figure>
+        <div class="split-content">
+          <p class="section-label">POR QUE MENHOUSE</p>
+          <div class="split-text">
+            A MenHouse foi criada para o homem que valoriza qualidade, tempo e resultado. Cada atendimento é pensado nos mínimos detalhes — do ambiente ao acabamento final.
+            <br><br>
+            Utilizamos ferramentas premium, técnicas atualizadas e produtos selecionados para garantir que você saia sempre com o melhor visual.
+          </div>
+          <a href="#booking" class="btn btn-dark">AGENDAR AGORA</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PACKAGES ========== -->
+    <section class="packages-section" id="packages">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">PACOTES ESPECIAIS</p>
+          <p class="section-subtitle">Combine serviços e economize. Criamos pacotes para cada estilo e rotina.</p>
+        </div>
+        <div class="packages-grid">
+
+          <article class="package-card">
+            <a href="#booking" class="package-link">
+              <figure class="package-media">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80" alt="Pacote Essencial" class="package-img">
+                <div class="package-overlay"><span class="package-tag">15% OFF</span></div>
+              </figure>
+              <div class="package-info">
+                <div class="package-row">
+                  <h3 class="package-name">PACOTE ESSENCIAL</h3>
+                  <div class="package-prices">
+                    <span class="price-current">R$ 55,00</span>
+                    <span class="price-old">R$ 65,00</span>
+                  </div>
+                </div>
+                <p class="package-desc">Corte Clássico + Design de Sobrancelha. Ideal para manutenção rápida e eficiente.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="package-card">
+            <a href="#booking" class="package-link">
+              <figure class="package-media">
+                <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=800&q=80" alt="Pacote Completo" class="package-img">
+                <div class="package-overlay"><span class="package-tag">20% OFF</span></div>
+              </figure>
+              <div class="package-info">
+                <div class="package-row">
+                  <h3 class="package-name">PACOTE COMPLETO</h3>
+                  <div class="package-prices">
+                    <span class="price-current">R$ 90,00</span>
+                    <span class="price-old">R$ 115,00</span>
+                  </div>
+                </div>
+                <p class="package-desc">Corte + Barba + Design de Sobrancelha. Saia impecável de cabeça a barba.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="package-card">
+            <a href="#booking" class="package-link">
+              <figure class="package-media">
+                <img src="https://images.unsplash.com/photo-1562004760-aceed7bb0fe3?w=800&q=80" alt="Pacote Premium" class="package-img">
+                <div class="package-overlay"><span class="package-tag">25% OFF</span></div>
+              </figure>
+              <div class="package-info">
+                <div class="package-row">
+                  <h3 class="package-name">PACOTE PREMIUM</h3>
+                  <div class="package-prices">
+                    <span class="price-current">R$ 115,00</span>
+                    <span class="price-old">R$ 155,00</span>
+                  </div>
+                </div>
+                <p class="package-desc">Corte + Barba + Hidratação + Sobrancelha. Experiência completa de cuidado masculino.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="package-card">
+            <a href="#booking" class="package-link">
+              <figure class="package-media">
+                <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800&q=80" alt="Mensalidade VIP" class="package-img">
+                <div class="package-overlay"><span class="package-tag">VIP</span></div>
+              </figure>
+              <div class="package-info">
+                <div class="package-row">
+                  <h3 class="package-name">MENSALIDADE VIP</h3>
+                  <div class="package-prices">
+                    <span class="price-current">R$ 199/mês</span>
+                  </div>
+                </div>
+                <p class="package-desc">Cortes e barbas ilimitados + prioridade no agendamento + 10% em produtos da casa.</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOKING BANNER ========== -->
+    <section class="booking-banner" id="booking">
+      <div class="booking-banner__inner">
+        <p class="booking-banner__sub">AGENDE ONLINE OU PELO WHATSAPP</p>
+        <p class="booking-banner__text">Ganhe 10% de desconto na sua primeira visita ao agendar agora</p>
+        <a href="https://wa.me/5511999999999" target="_blank" class="booking-banner__link">
+          AGENDAR PELO WHATSAPP →
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== OUR BARBERS ========== -->
+    <section class="barbers-section" id="barbers">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">NOSSOS BARBEIROS</p>
+          <p class="section-subtitle">Profissionais apaixonados pelo que fazem, com anos de experiência e especialização.</p>
+        </div>
+        <div class="barbers-grid">
+
+          <div class="barber-card">
+            <div class="barber-img-wrap">
+              <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?w=600&q=80" alt="Lucas Mendes" class="barber-img">
+            </div>
+            <div class="barber-info">
+              <h3 class="barber-name">LUCAS MENDES</h3>
+              <p class="barber-role">Fundador & Barbeiro Sênior</p>
+              <p class="barber-bio">Com mais de 12 anos de experiência, Lucas é especialista em cortes clássicos e modernos. Formado em Lisboa, traz técnicas europeias ao Brasil.</p>
+              <div class="barber-specs">
+                <span>✦ Corte Clássico</span>
+                <span>✦ Fade Técnico</span>
+                <span>✦ Barba Estilizada</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="barber-card">
+            <div class="barber-img-wrap">
+              <img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=600&q=80" alt="Felipe Santos" class="barber-img">
+            </div>
+            <div class="barber-info">
+              <h3 class="barber-name">FELIPE SANTOS</h3>
+              <p class="barber-role">Barbeiro Sênior</p>
+              <p class="barber-bio">Felipe é referência em degradês e cortes contemporâneos. Especialista em cabelos crespos e cacheados, atende mais de 200 clientes por mês.</p>
+              <div class="barber-specs">
+                <span>✦ Degradê & Fade</span>
+                <span>✦ Cabelos Crespos</span>
+                <span>✦ Desenho na Navalha</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="barber-card">
+            <div class="barber-img-wrap">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&q=80" alt="Rafael Costa" class="barber-img">
+            </div>
+            <div class="barber-info">
+              <h3 class="barber-name">RAFAEL COSTA</h3>
+              <p class="barber-role">Barbeiro & Especialista em Barba</p>
+              <p class="barber-bio">Rafael transforma barbas. Especializado em modelagem e cuidados capilares, é responsável pela linha de produtos próprios da MenHouse.</p>
+              <div class="barber-specs">
+                <span>✦ Modelagem de Barba</span>
+                <span>✦ Navalhação</span>
+                <span>✦ Hidratação Capilar</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="barber-card">
+            <div class="barber-img-wrap">
+              <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=600&q=80" alt="André Lima" class="barber-img">
+            </div>
+            <div class="barber-info">
+              <h3 class="barber-name">ANDRÉ LIMA</h3>
+              <p class="barber-role">Barbeiro</p>
+              <p class="barber-bio">Formado no melhor curso da cidade, André traz energia e as técnicas mais modernas da atualidade. Especialista em undercut e texturas.</p>
+              <div class="barber-specs">
+                <span>✦ Undercut</span>
+                <span>✦ Texturas</span>
+                <span>✦ Coloração</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT BRAND (split left) ========== -->
+    <section class="split-section split-section--reverse" id="about-brand">
+      <div class="split-inner">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1622288432450-277d0fef5ed6?w=1000&q=80" alt="Sobre a MenHouse" class="split-img">
+        </figure>
+        <div class="split-content">
+          <p class="section-label">SOBRE A MENHOUSE</p>
+          <div class="split-text">
+            A MenHouse nasceu em 2018 com uma missão simples: criar um espaço onde o homem pudesse se cuidar sem pressa e com qualidade.
+            <br><br>
+            Hoje, com 3 unidades em São Paulo e mais de 5.000 clientes satisfeitos por mês, somos referência em barbearia premium na cidade.
+            <br><br>
+            — Lucas Mendes, Fundador
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOCATIONS ========== -->
+    <section class="locations-section" id="locations">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">NOSSAS UNIDADES</p>
+          <p class="section-subtitle">Três unidades em São Paulo para você sempre estar perto de um corte impecável.</p>
+        </div>
+        <div class="locations-grid">
+
+          <div class="location-card">
+            <div class="location-img-wrap">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=700&q=80" alt="MenHouse Pinheiros" class="location-img">
+            </div>
+            <div class="location-info">
+              <h3 class="location-name">PINHEIROS</h3>
+              <p class="location-address">Rua dos Pinheiros, 520<br>Pinheiros, São Paulo — SP</p>
+              <p class="location-hours">Seg–Sex: 9h–20h &nbsp;|&nbsp; Sáb: 9h–18h</p>
+              <a href="https://maps.google.com" target="_blank" class="btn-location">VER NO MAPA →</a>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <div class="location-img-wrap">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80" alt="MenHouse Vila Madalena" class="location-img">
+            </div>
+            <div class="location-info">
+              <h3 class="location-name">VILA MADALENA</h3>
+              <p class="location-address">Rua Aspicuelta, 135<br>Vila Madalena, São Paulo — SP</p>
+              <p class="location-hours">Seg–Sex: 9h–20h &nbsp;|&nbsp; Sáb: 9h–18h</p>
+              <a href="https://maps.google.com" target="_blank" class="btn-location">VER NO MAPA →</a>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <div class="location-img-wrap">
+              <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=700&q=80" alt="MenHouse Itaim Bibi" class="location-img">
+            </div>
+            <div class="location-info">
+              <h3 class="location-name">ITAIM BIBI</h3>
+              <p class="location-address">Av. Brig. Faria Lima, 2369<br>Itaim Bibi, São Paulo — SP</p>
+              <p class="location-hours">Seg–Sex: 9h–21h &nbsp;|&nbsp; Sáb: 9h–19h</p>
+              <a href="https://maps.google.com" target="_blank" class="btn-location">VER NO MAPA →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES ========== -->
+    <section class="features-section">
+      <div class="features-inner">
+        <div class="feature-item">
+          <p class="feature-text">FERRAMENTAS PREMIUM IMPORTADAS</p>
+        </div>
+        <div class="feature-item">
+          <p class="feature-text">AMBIENTE EXCLUSIVO + CLIMATIZADO</p>
+        </div>
+        <div class="feature-item">
+          <p class="feature-text">BARBEIROS CERTIFICADOS</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== REVIEWS ========== -->
+    <section class="reviews-section" id="reviews">
+      <div class="reviews-wrap">
+        <div class="reviews-top">
+          <h2 class="reviews-title">AVALIAÇÕES</h2>
+          <div class="reviews-avg">
+            <span class="avg-num">4.9</span>
+            <span class="avg-stars">★★★★★</span>
+            <span class="avg-based">Baseado em 127 avaliações</span>
+          </div>
+          <a href="#booking" class="btn btn-ghost">Deixar avaliação</a>
+        </div>
+        <hr class="reviews-hr">
+        <div class="reviews-list">
+
+          <article class="review-row">
+            <div class="review-meta">
+              <p class="review-name">Rodrigo M.</p>
+              <span class="review-badge">CLIENTE VERIFICADO</span>
+            </div>
+            <div class="review-body">
+              <p class="review-stars">★★★★★</p>
+              <p class="review-headline">"Melhor barbearia que já fui"</p>
+              <p class="review-text">O Lucas é incrível. Fui sem saber o que queria e ele sugeriu um corte perfeito pro meu rosto. Saí completamente satisfeito. Recomendo demais!</p>
+            </div>
+            <div class="review-date">Março 2025</div>
+          </article>
+          <hr class="reviews-hr">
+
+          <article class="review-row">
+            <div class="review-meta">
+              <p class="review-name">Thiago K.</p>
+              <span class="review-badge">CLIENTE VERIFICADO</span>
+            </div>
+            <div class="review-body">
+              <p class="review-stars">★★★★★</p>
+              <p class="review-headline">"Barba impecável toda semana"</p>
+              <p class="review-text">O Rafael cuida da minha barba há 2 anos. Nunca saio insatisfeito. O ambiente é ótimo, cheiroso e bem decorado. Vale cada centavo.</p>
+            </div>
+            <div class="review-date">Fevereiro 2025</div>
+          </article>
+          <hr class="reviews-hr">
+
+          <article class="review-row">
+            <div class="review-meta">
+              <p class="review-name">Caio F.</p>
+              <span class="review-badge">CLIENTE VERIFICADO</span>
+            </div>
+            <div class="review-body">
+              <p class="review-stars">★★★★★</p>
+              <p class="review-headline">"Atendimento de alto nível"</p>
+              <p class="review-text">Fui na unidade do Itaim e fiquei impressionado. Café na hora, ambiente premium. E o corte ficou perfeito. Já sou cliente fiel.</p>
+            </div>
+            <div class="review-date">Janeiro 2025</div>
+          </article>
+          <hr class="reviews-hr">
+
+          <article class="review-row">
+            <div class="review-meta">
+              <p class="review-name">Bruno S.</p>
+              <span class="review-badge">CLIENTE VERIFICADO</span>
+            </div>
+            <div class="review-body">
+              <p class="review-stars">★★★★★</p>
+              <p class="review-headline">"Melhor degradê da cidade"</p>
+              <p class="review-text">O Felipe faz o melhor fade que já vi. Já tentei vários lugares antes e nenhum chegava perto. O preço é justo e resultado é consistente.</p>
+            </div>
+            <div class="review-date">Dezembro 2024</div>
+          </article>
+          <hr class="reviews-hr">
+
+          <article class="review-row">
+            <div class="review-meta">
+              <p class="review-name">Gustavo R.</p>
+              <span class="review-badge">CLIENTE VERIFICADO</span>
+            </div>
+            <div class="review-body">
+              <p class="review-stars">★★★★★</p>
+              <p class="review-headline">"Pacote VIP vale muito"</p>
+              <p class="review-text">Assino o pacote mensal VIP e foi a melhor decisão. Vou toda semana e saio sempre perfeito. A prioridade no agendamento é um diferencial enorme.</p>
+            </div>
+            <div class="review-date">Novembro 2024</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <p class="section-label">FALE CONOSCO</p>
+          <h2 class="contact-title">Entre em<br>contato</h2>
+          <p class="contact-text">Dúvidas, parcerias ou agendamentos especiais? Fale diretamente com a gente.</p>
+          <div class="contact-links">
+            <a href="https://wa.me/5511999999999" target="_blank" class="contact-link">WhatsApp: (11) 99999-9999</a>
+            <a href="mailto:contato@menhouse.com.br" class="contact-link">contato@menhouse.com.br</a>
+            <a href="https://instagram.com/menhousebarbearia" target="_blank" class="contact-link">@menhousebarbearia</a>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark btn-full">ENVIAR MENSAGEM</button>
+          <p class="form-feedback" id="formFeedback"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="#contact">Contato</a></li>
+          <li><a href="#about-brand">Sobre</a></li>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#locations">Unidades</a></li>
+          <li><a href="https://instagram.com/menhousebarbearia" target="_blank">Instagram</a></li>
+          <li><a href="https://tiktok.com/@menhousebarbearia" target="_blank">TikTok</a></li>
+        </ul>
+      </nav>
+      <div class="footer-bottom">
+        <div class="footer-newsletter">
+          <p class="newsletter-text">
+            Receba novidades, dicas de estilo e promoções exclusivas direto no seu e-mail.
+          </p>
+          <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+            <input type="email" placeholder="Seu e-mail" required>
+            <button type="submit">INSCREVER</button>
+          </form>
+          <p class="newsletter-terms">
+            Ao se inscrever, você concorda com nossos
+            <a href="#">Termos</a> e <a href="#">Política de Privacidade</a>.
+          </p>
+        </div>
+        <div class="footer-brand">
+          <h2 class="footer-logo">MEN<span>HOUSE</span></h2>
+          <p>© 2025, MenHouse Barbearia.<br>CNPJ: 00.000.000/0001-00</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ---- Sticky Header ---- */
+    const header = document.getElementById('siteHeader');
+    const annBar = document.querySelector('.announcement-bar');
+    const annHeight = annBar ? annBar.offsetHeight : 38;
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > annHeight + 20) {
+        header.classList.add('sticky');
+      } else {
+        header.classList.remove('sticky');
+      }
+    });
+
+    /* ---- Mobile Menu ---- */
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileNav  = document.getElementById('mobileNav');
+
+    menuToggle.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+      menuToggle.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        menuToggle.classList.remove('active');
+      });
+    });
+
+    /* ---- Smooth Scroll ---- */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = header.offsetHeight + 10;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* ---- Contact Form ---- */
+    function handleForm(e) {
+      e.preventDefault();
+      const fb = document.getElementById('formFeedback');
+      fb.textContent = 'Mensagem enviada! Entraremos em contato em breve.';
+      fb.style.color = '#2a9d2a';
+      e.target.reset();
+    }
+
+    /* ---- Newsletter ---- */
+    function handleNewsletter(e) {
+      e.preventDefault();
+      e.target.querySelector('input').value = '';
+      alert('Inscrição realizada com sucesso! Obrigado.');
+    }
+  </script>
+
+</body>
+</html>
